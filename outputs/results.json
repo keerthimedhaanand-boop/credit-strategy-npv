@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "n_train": 75004,
+    "n_test": 172375,
+    "train_period": "Jun 2007 - Dec 2012",
+    "test_period": "Jan 2013 - Jun 2014",
+    "bad_rate_train": 0.13037971308196897,
+    "bad_rate_test": 0.12700797679477882,
+    "auc_logistic": 0.6292990943452412,
+    "gini_logistic": 0.25859818869048246,
+    "auc_lightgbm": 0.6356668410600224,
+    "gini_lightgbm": 0.2713336821200447,
+    "gini_lendingclub_subgrade": 0.2981674586874321,
+    "mean_pd_lightgbm": 0.129844430860539,
+    "default_cash_ratio": 0.5681235341784483
+  },
+  "strategy": {
+    "champion_book_all": {
+      "loans": 172375,
+      "approval_rate": 1.0,
+      "bad_rate": 0.12700797679477882,
+      "lent_gbp": 2186408500.0,
+      "realised_npv_gbp": 57677627.49685714,
+      "npv_per_100_lent": 2.638007833250609
+    },
+    "challenger_npv_cutoff": {
+      "loans": 119484,
+      "approval_rate": 0.693163161711385,
+      "bad_rate": 0.1371815473201433,
+      "lent_gbp": 1514840925.0,
+      "realised_npv_gbp": 54714038.63709906,
+      "npv_per_100_lent": 3.6118669448476286
+    },
+    "declined": {
+      "loans": 52891,
+      "approval_rate": 0.30683683828861497,
+      "bad_rate": 0.10402525949594449,
+      "lent_gbp": 671567575.0,
+      "realised_npv_gbp": 2963588.8597580697,
+      "npv_per_100_lent": 0.44129421521848633
+    }
+  }
+}
